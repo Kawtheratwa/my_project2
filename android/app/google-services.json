@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059125240091",
+    "project_id": "anamel-78382",
+    "storage_bucket": "anamel-78382.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059125240091:android:530f1fd500f7c26a18f3be",
+        "android_client_info": {
+          "package_name": "com.example.my_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZoMzp871q0_wCStr0RDkA_9iTzkFZuko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
